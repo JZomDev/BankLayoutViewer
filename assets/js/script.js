@@ -139,6 +139,26 @@
       hideCellContextMenu();
     });
 
+    // Move row up / down; showCellContextMenu greys out "up" on the top row
+    function moveBtn(id, label, dir){
+      const btn = document.createElement('div');
+      btn.className = 'cm-item';
+      btn.id = id;
+      btn.textContent = label;
+      btn.style.padding = '8px 10px';
+      btn.style.cursor = 'pointer';
+      btn.addEventListener('click', (ev) => {
+        ev.stopPropagation();
+        if(btn.dataset.disabled) return;
+        const row = Number(menu.dataset.row);
+        if(Number.isFinite(row)) moveRowBy(row, dir);
+        hideCellContextMenu();
+      });
+      return btn;
+    }
+    const upBtn = moveBtn('cm-move-up', 'Move row up', -1);
+    const downBtn = moveBtn('cm-move-down', 'Move row down', 1);
+
     const variationBtn = document.createElement('div');
     variationBtn.className = 'cm-item';
     variationBtn.id = 'cm-variation';
@@ -156,6 +176,8 @@
 
     menu.appendChild(variationBtn);
     menu.appendChild(divider);
+    menu.appendChild(upBtn);
+    menu.appendChild(downBtn);
     menu.appendChild(insertBtn);
     menu.appendChild(delBtn);
     document.body.appendChild(menu);
@@ -173,6 +195,11 @@
     if(!menu) return;
     menu.dataset.row = String(row);
     menu._cell = cell;
+    const upBtn = menu.querySelector('#cm-move-up');
+    const atTop = row === 0;
+    if(atTop) upBtn.dataset.disabled = '1'; else delete upBtn.dataset.disabled;
+    upBtn.style.opacity = atTop ? '0.4' : '';
+    upBtn.style.cursor = atTop ? 'default' : 'pointer';
     // the variation entry is only for cells holding an item, and needs the group data
     const canToggle = !!(cell && cell.dataset.itemId && itemVariations);
     menu.querySelector('#cm-variation').style.display = canToggle ? 'block' : 'none';
@@ -438,6 +465,15 @@
     // drop any items that moved beyond the new grid height
     current.items = current.items.filter(it => Number(it.y) < Number(current.height));
     // re-render the layout and list
+    showLayout(current);
+    renderLayoutsList();
+    try{ if(window && typeof window.saveLayoutsToStorage === 'function') window.saveLayoutsToStorage(layouts); }catch(e){}
+  }
+
+  function moveRowBy(rowIndex, dir){
+    if(!current) return;
+    current.items = current.items || [];
+    if(!window.moveRow(current, rowIndex, dir)) return;
     showLayout(current);
     renderLayoutsList();
     try{ if(window && typeof window.saveLayoutsToStorage === 'function') window.saveLayoutsToStorage(layouts); }catch(e){}
