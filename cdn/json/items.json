@@ -3751,15 +3751,15 @@
   },
   {
     "name": "Angry giant rat bone",
-    "id": 34906,
-    "image": "Angry giant rat bone (polished).png",
-    "imagepath": "34906.png"
-  },
-  {
-    "name": "Angry giant rat bone",
     "id": 34966,
     "image": "Angry giant rat bone.png",
     "imagepath": "34966.png"
+  },
+  {
+    "name": "Angry giant rat bone",
+    "id": 34906,
+    "image": "Angry giant rat bone (polished).png",
+    "imagepath": "34906.png"
   },
   {
     "name": "Angry giant rat bone in vinegar",
@@ -3877,15 +3877,15 @@
   },
   {
     "name": "Ankou bone",
-    "id": 34908,
-    "image": "Ankou bone (polished).png",
-    "imagepath": "34908.png"
-  },
-  {
-    "name": "Ankou bone",
     "id": 34968,
     "image": "Ankou bone.png",
     "imagepath": "34968.png"
+  },
+  {
+    "name": "Ankou bone",
+    "id": 34908,
+    "image": "Ankou bone (polished).png",
+    "imagepath": "34908.png"
   },
   {
     "name": "Ankou bone in vinegar",
@@ -5028,6 +5028,12 @@
     "imagepath": "10810.png"
   },
   {
+    "name": "Arctic pine stake",
+    "id": 35063,
+    "image": "Arctic pine stake.png",
+    "imagepath": "35063.png"
+  },
+  {
     "name": "Arctic pyre logs",
     "id": 10808,
     "image": "Arctic pyre logs.png",
@@ -5485,15 +5491,15 @@
   },
   {
     "name": "Armoured zombie bone",
-    "id": 34910,
-    "image": "Armoured zombie bone (polished).png",
-    "imagepath": "34910.png"
-  },
-  {
-    "name": "Armoured zombie bone",
     "id": 34970,
     "image": "Armoured zombie bone.png",
     "imagepath": "34970.png"
+  },
+  {
+    "name": "Armoured zombie bone",
+    "id": 34910,
+    "image": "Armoured zombie bone (polished).png",
+    "imagepath": "34910.png"
   },
   {
     "name": "Armoured zombie bone in vinegar",
@@ -6151,15 +6157,15 @@
   },
   {
     "name": "Aviansie wing",
-    "id": 34912,
-    "image": "Aviansie wing (polished).png",
-    "imagepath": "34912.png"
-  },
-  {
-    "name": "Aviansie wing",
     "id": 34972,
     "image": "Aviansie wing.png",
     "imagepath": "34972.png"
+  },
+  {
+    "name": "Aviansie wing",
+    "id": 34912,
+    "image": "Aviansie wing (polished).png",
+    "imagepath": "34912.png"
   },
   {
     "name": "Aviansie wing in vinegar",
@@ -8176,6 +8182,12 @@
     "id": 5521,
     "image": "Binding necklace.png",
     "imagepath": "5521.png"
+  },
+  {
+    "name": "Binding stake",
+    "id": 35067,
+    "image": "Binding stake.png",
+    "imagepath": "35067.png"
   },
   {
     "name": "Bird book",
@@ -10495,15 +10507,15 @@
   },
   {
     "name": "Blue dragon bone",
-    "id": 34914,
-    "image": "Blue dragon bone (polished).png",
-    "imagepath": "34914.png"
-  },
-  {
-    "name": "Blue dragon bone",
     "id": 34974,
     "image": "Blue dragon bone.png",
     "imagepath": "34974.png"
+  },
+  {
+    "name": "Blue dragon bone",
+    "id": 34914,
+    "image": "Blue dragon bone (polished).png",
+    "imagepath": "34914.png"
   },
   {
     "name": "Blue dragon bone in vinegar",
@@ -11011,15 +11023,15 @@
   },
   {
     "name": "Boar bone",
-    "id": 34916,
-    "image": "Boar bone (polished).png",
-    "imagepath": "34916.png"
-  },
-  {
-    "name": "Boar bone",
     "id": 34976,
     "image": "Boar bone.png",
     "imagepath": "34976.png"
+  },
+  {
+    "name": "Boar bone",
+    "id": 34916,
+    "image": "Boar bone (polished).png",
+    "imagepath": "34916.png"
   },
   {
     "name": "Boar bone in vinegar",
@@ -15270,6 +15282,24 @@
     "imagepath": "31986.png"
   },
   {
+    "name": "Captain's log",
+    "id": 35060,
+    "image": "Captain's log (The Graveyard).png",
+    "imagepath": "35060.png"
+  },
+  {
+    "name": "Captain's log",
+    "id": 35061,
+    "image": "Captain's log (The Graveyard).png",
+    "imagepath": "35061.png"
+  },
+  {
+    "name": "Captain's log (e)",
+    "id": 35062,
+    "image": "Captain's log (The Graveyard).png",
+    "imagepath": "35062.png"
+  },
+  {
     "name": "Captured wind mote",
     "id": 31745,
     "image": "Captured wind mote.png",
@@ -15547,15 +15577,15 @@
   },
   {
     "name": "Catablepon ribs",
-    "id": 34918,
-    "image": "Catablepon ribs (polished).png",
-    "imagepath": "34918.png"
-  },
-  {
-    "name": "Catablepon ribs",
     "id": 34978,
     "image": "Catablepon ribs.png",
     "imagepath": "34978.png"
+  },
+  {
+    "name": "Catablepon ribs",
+    "id": 34918,
+    "image": "Catablepon ribs (polished).png",
+    "imagepath": "34918.png"
   },
   {
     "name": "Catablepon ribs in vinegar",
@@ -15649,15 +15679,15 @@
   },
   {
     "name": "Cave horror bone",
-    "id": 34920,
-    "image": "Cave horror bone (polished).png",
-    "imagepath": "34920.png"
-  },
-  {
-    "name": "Cave horror bone",
     "id": 34980,
     "image": "Cave horror bone.png",
     "imagepath": "34980.png"
+  },
+  {
+    "name": "Cave horror bone",
+    "id": 34920,
+    "image": "Cave horror bone (polished).png",
+    "imagepath": "34920.png"
   },
   {
     "name": "Cave horror bone in vinegar",
@@ -16159,15 +16189,15 @@
   },
   {
     "name": "Chicken wing",
-    "id": 34922,
-    "image": "Chicken wing (polished).png",
-    "imagepath": "34922.png"
-  },
-  {
-    "name": "Chicken wing",
     "id": 34982,
     "image": "Chicken wing.png",
     "imagepath": "34982.png"
+  },
+  {
+    "name": "Chicken wing",
+    "id": 34922,
+    "image": "Chicken wing (polished).png",
+    "imagepath": "34922.png"
   },
   {
     "name": "Chicken wing in vinegar",
@@ -21643,15 +21673,15 @@
   },
   {
     "name": "Colonel radick's bone",
-    "id": 34924,
-    "image": "Colonel radick's bone (polished).png",
-    "imagepath": "34924.png"
-  },
-  {
-    "name": "Colonel radick's bone",
     "id": 34984,
     "image": "Colonel radick's bone.png",
     "imagepath": "34984.png"
+  },
+  {
+    "name": "Colonel radick's bone",
+    "id": 34924,
+    "image": "Colonel radick's bone (polished).png",
+    "imagepath": "34924.png"
   },
   {
     "name": "Colonel radick's bone in vinegar",
@@ -23029,15 +23059,15 @@
   },
   {
     "name": "Cow bone",
-    "id": 34926,
-    "image": "Cow bone (polished).png",
-    "imagepath": "34926.png"
-  },
-  {
-    "name": "Cow bone",
     "id": 34986,
     "image": "Cow bone.png",
     "imagepath": "34986.png"
+  },
+  {
+    "name": "Cow bone",
+    "id": 34926,
+    "image": "Cow bone (polished).png",
+    "imagepath": "34926.png"
   },
   {
     "name": "Cow bone in vinegar",
@@ -25519,15 +25549,15 @@
   },
   {
     "name": "Crawling hand bone",
-    "id": 34928,
-    "image": "Crawling hand bone (polished).png",
-    "imagepath": "34928.png"
-  },
-  {
-    "name": "Crawling hand bone",
     "id": 34988,
     "image": "Crawling hand bone.png",
     "imagepath": "34988.png"
+  },
+  {
+    "name": "Crawling hand bone",
+    "id": 34928,
+    "image": "Crawling hand bone (polished).png",
+    "imagepath": "34928.png"
   },
   {
     "name": "Crawling hand bone in vinegar",
@@ -25657,15 +25687,15 @@
   },
   {
     "name": "Crocodile bone",
-    "id": 34930,
-    "image": "Crocodile bone (polished).png",
-    "imagepath": "34930.png"
-  },
-  {
-    "name": "Crocodile bone",
     "id": 34990,
     "image": "Crocodile bone.png",
     "imagepath": "34990.png"
+  },
+  {
+    "name": "Crocodile bone",
+    "id": 34930,
+    "image": "Crocodile bone (polished).png",
+    "imagepath": "34930.png"
   },
   {
     "name": "Crocodile bone in vinegar",
@@ -26959,15 +26989,15 @@
   },
   {
     "name": "Cyclops bone",
-    "id": 34932,
-    "image": "Cyclops bone (polished).png",
-    "imagepath": "34932.png"
-  },
-  {
-    "name": "Cyclops bone",
     "id": 34992,
     "image": "Cyclops bone.png",
     "imagepath": "34992.png"
+  },
+  {
+    "name": "Cyclops bone",
+    "id": 34932,
+    "image": "Cyclops bone (polished).png",
+    "imagepath": "34932.png"
   },
   {
     "name": "Cyclops bone in vinegar",
@@ -30937,15 +30967,15 @@
   },
   {
     "name": "Druid ribs",
-    "id": 34934,
-    "image": "Druid ribs (polished).png",
-    "imagepath": "34934.png"
-  },
-  {
-    "name": "Druid ribs",
     "id": 34994,
     "image": "Druid ribs.png",
     "imagepath": "34994.png"
+  },
+  {
+    "name": "Druid ribs",
+    "id": 34934,
+    "image": "Druid ribs (polished).png",
+    "imagepath": "34934.png"
   },
   {
     "name": "Druid ribs in vinegar",
@@ -31096,6 +31126,12 @@
     "id": 25706,
     "image": "Dusty note.png",
     "imagepath": "25706.png"
+  },
+  {
+    "name": "Dusty ownership note",
+    "id": 35075,
+    "image": "Dusty ownership note.png",
+    "imagepath": "35075.png"
   },
   {
     "name": "Dusty scroll",
@@ -35455,15 +35491,15 @@
   },
   {
     "name": "Fox bone",
-    "id": 34936,
-    "image": "Fox bone (polished).png",
-    "imagepath": "34936.png"
-  },
-  {
-    "name": "Fox bone",
     "id": 34996,
     "image": "Fox bone.png",
     "imagepath": "34996.png"
+  },
+  {
+    "name": "Fox bone",
+    "id": 34936,
+    "image": "Fox bone (polished).png",
+    "imagepath": "34936.png"
   },
   {
     "name": "Fox bone in vinegar",
@@ -35893,15 +35929,15 @@
   },
   {
     "name": "Frogeel spine",
-    "id": 34938,
-    "image": "Frogeel spine (polished).png",
-    "imagepath": "34938.png"
-  },
-  {
-    "name": "Frogeel spine",
     "id": 34998,
     "image": "Frogeel spine.png",
     "imagepath": "34998.png"
+  },
+  {
+    "name": "Frogeel spine",
+    "id": 34938,
+    "image": "Frogeel spine (polished).png",
+    "imagepath": "34938.png"
   },
   {
     "name": "Frogeel spine in vinegar",
@@ -37141,15 +37177,15 @@
   },
   {
     "name": "Gnome child bone",
-    "id": 34940,
-    "image": "Gnome child bone (polished).png",
-    "imagepath": "34940.png"
-  },
-  {
-    "name": "Gnome child bone",
     "id": 35000,
     "image": "Gnome child bone.png",
     "imagepath": "35000.png"
+  },
+  {
+    "name": "Gnome child bone",
+    "id": 34940,
+    "image": "Gnome child bone (polished).png",
+    "imagepath": "34940.png"
   },
   {
     "name": "Gnome child bone in vinegar",
@@ -37279,15 +37315,15 @@
   },
   {
     "name": "Goat ribs",
-    "id": 34942,
-    "image": "Goat ribs (polished).png",
-    "imagepath": "34942.png"
-  },
-  {
-    "name": "Goat ribs",
     "id": 35002,
     "image": "Goat ribs.png",
     "imagepath": "35002.png"
+  },
+  {
+    "name": "Goat ribs",
+    "id": 34942,
+    "image": "Goat ribs (polished).png",
+    "imagepath": "34942.png"
   },
   {
     "name": "Goat ribs in vinegar",
@@ -38064,6 +38100,18 @@
     "imagepath": "30062.png"
   },
   {
+    "name": "Graceful boots",
+    "id": 35054,
+    "image": "Graceful boots (Fremennik).png",
+    "imagepath": "35054.png"
+  },
+  {
+    "name": "Graceful boots",
+    "id": 35056,
+    "image": "Graceful boots (Fremennik).png",
+    "imagepath": "35056.png"
+  },
+  {
     "name": "Graceful cape",
     "id": 11852,
     "image": "Graceful cape.png",
@@ -38362,6 +38410,18 @@
     "id": 30059,
     "image": "Graceful gloves (Varlamore).png",
     "imagepath": "30059.png"
+  },
+  {
+    "name": "Graceful gloves",
+    "id": 35051,
+    "image": "Graceful gloves (Fremennik).png",
+    "imagepath": "35051.png"
+  },
+  {
+    "name": "Graceful gloves",
+    "id": 35053,
+    "image": "Graceful gloves (Fremennik).png",
+    "imagepath": "35053.png"
   },
   {
     "name": "Graceful hood",
@@ -38664,6 +38724,18 @@
     "imagepath": "30056.png"
   },
   {
+    "name": "Graceful legs",
+    "id": 35048,
+    "image": "Graceful legs (Fremennik).png",
+    "imagepath": "35048.png"
+  },
+  {
+    "name": "Graceful legs",
+    "id": 35050,
+    "image": "Graceful legs (Fremennik).png",
+    "imagepath": "35050.png"
+  },
+  {
     "name": "Graceful top",
     "id": 11854,
     "image": "Graceful top.png",
@@ -38806,6 +38878,18 @@
     "id": 30053,
     "image": "Graceful top (Varlamore).png",
     "imagepath": "30053.png"
+  },
+  {
+    "name": "Graceful top",
+    "id": 35045,
+    "image": "Graceful top (Fremennik).png",
+    "imagepath": "35045.png"
+  },
+  {
+    "name": "Graceful top",
+    "id": 35047,
+    "image": "Graceful top (Fremennik).png",
+    "imagepath": "35047.png"
   },
   {
     "name": "Grail bell",
@@ -43840,6 +43924,12 @@
     "id": 6916,
     "image": "Infinity top.png",
     "imagepath": "6916.png"
+  },
+  {
+    "name": "Infused arctic pine stake",
+    "id": 35065,
+    "image": "Infused arctic pine stake.png",
+    "imagepath": "35065.png"
   },
   {
     "name": "Infused earth talisman",
@@ -64896,6 +64986,12 @@
     "imagepath": "329.png"
   },
   {
+    "name": "Salt-crusted lamp",
+    "id": 35071,
+    "image": "Salt-crusted lamp.png",
+    "imagepath": "35071.png"
+  },
+  {
     "name": "Saltpetre",
     "id": 13421,
     "image": "Saltpetre.png",
@@ -66118,6 +66214,12 @@
     "id": 8934,
     "image": "Scrapey tree logs.png",
     "imagepath": "8934.png"
+  },
+  {
+    "name": "Scratched note",
+    "id": 35076,
+    "image": "Scratched note.png",
+    "imagepath": "35076.png"
   },
   {
     "name": "Scrawled note",
@@ -70920,6 +71022,12 @@
     "imagepath": "24063.png"
   },
   {
+    "name": "Soggy ownership note",
+    "id": 35074,
+    "image": "Soggy ownership note.png",
+    "imagepath": "35074.png"
+  },
+  {
     "name": "Soiled page",
     "id": 30068,
     "image": "Soiled page.png",
@@ -70984,6 +71092,12 @@
     "id": 25344,
     "image": "Soul cape (red).png",
     "imagepath": "25344.png"
+  },
+  {
+    "name": "Soul essence",
+    "id": 35069,
+    "image": "Soul essence.png",
+    "imagepath": "35069.png"
   },
   {
     "name": "Soul fragment",
@@ -71083,6 +71197,12 @@
   },
   {
     "name": "Spaniel puppy",
+    "id": 34565,
+    "image": "Spaniel puppy (white).png",
+    "imagepath": "34565.png"
+  },
+  {
+    "name": "Spaniel puppy",
     "id": 34563,
     "image": "Spaniel puppy (red).png",
     "imagepath": "34563.png"
@@ -71092,12 +71212,6 @@
     "id": 34567,
     "image": "Spaniel puppy (black).png",
     "imagepath": "34567.png"
-  },
-  {
-    "name": "Spaniel puppy",
-    "id": 34565,
-    "image": "Spaniel puppy (white).png",
-    "imagepath": "34565.png"
   },
   {
     "name": "Spanner",
@@ -76114,6 +76228,12 @@
     "id": 22512,
     "image": "The Wild Hunt.png",
     "imagepath": "22512.png"
+  },
+  {
+    "name": "The blind seer",
+    "id": 35072,
+    "image": "The blind seer.png",
+    "imagepath": "35072.png"
   },
   {
     "name": "The desert trout - ship's log",
@@ -81778,6 +81898,12 @@
     "id": 5340,
     "image": "Watering can(8).png",
     "imagepath": "5340.png"
+  },
+  {
+    "name": "Waterlogged book",
+    "id": 35073,
+    "image": "Waterlogged book (The Graveyard).png",
+    "imagepath": "35073.png"
   },
   {
     "name": "Waterlogged journal",
