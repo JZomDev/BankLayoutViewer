@@ -3756,6 +3756,12 @@
     "imagepath": "34906.png"
   },
   {
+    "name": "Angry giant rat bone",
+    "id": 34966,
+    "image": "Angry giant rat bone.png",
+    "imagepath": "34966.png"
+  },
+  {
     "name": "Angry giant rat bone in vinegar",
     "id": 34846,
     "image": "Angry giant rat bone in vinegar.png",
@@ -3874,6 +3880,12 @@
     "id": 34908,
     "image": "Ankou bone (polished).png",
     "imagepath": "34908.png"
+  },
+  {
+    "name": "Ankou bone",
+    "id": 34968,
+    "image": "Ankou bone.png",
+    "imagepath": "34968.png"
   },
   {
     "name": "Ankou bone in vinegar",
@@ -5478,6 +5490,12 @@
     "imagepath": "34910.png"
   },
   {
+    "name": "Armoured zombie bone",
+    "id": 34970,
+    "image": "Armoured zombie bone.png",
+    "imagepath": "34970.png"
+  },
+  {
     "name": "Armoured zombie bone in vinegar",
     "id": 34850,
     "image": "Armoured zombie bone in vinegar.png",
@@ -6136,6 +6154,12 @@
     "id": 34912,
     "image": "Aviansie wing (polished).png",
     "imagepath": "34912.png"
+  },
+  {
+    "name": "Aviansie wing",
+    "id": 34972,
+    "image": "Aviansie wing.png",
+    "imagepath": "34972.png"
   },
   {
     "name": "Aviansie wing in vinegar",
@@ -10476,6 +10500,12 @@
     "imagepath": "34914.png"
   },
   {
+    "name": "Blue dragon bone",
+    "id": 34974,
+    "image": "Blue dragon bone.png",
+    "imagepath": "34974.png"
+  },
+  {
     "name": "Blue dragon bone in vinegar",
     "id": 34854,
     "image": "Blue dragon bone in vinegar.png",
@@ -10984,6 +11014,12 @@
     "id": 34916,
     "image": "Boar bone (polished).png",
     "imagepath": "34916.png"
+  },
+  {
+    "name": "Boar bone",
+    "id": 34976,
+    "image": "Boar bone.png",
+    "imagepath": "34976.png"
   },
   {
     "name": "Boar bone in vinegar",
@@ -15516,6 +15552,12 @@
     "imagepath": "34918.png"
   },
   {
+    "name": "Catablepon ribs",
+    "id": 34978,
+    "image": "Catablepon ribs.png",
+    "imagepath": "34978.png"
+  },
+  {
     "name": "Catablepon ribs in vinegar",
     "id": 34858,
     "image": "Catablepon ribs in vinegar.png",
@@ -15610,6 +15652,12 @@
     "id": 34920,
     "image": "Cave horror bone (polished).png",
     "imagepath": "34920.png"
+  },
+  {
+    "name": "Cave horror bone",
+    "id": 34980,
+    "image": "Cave horror bone.png",
+    "imagepath": "34980.png"
   },
   {
     "name": "Cave horror bone in vinegar",
@@ -16114,6 +16162,12 @@
     "id": 34922,
     "image": "Chicken wing (polished).png",
     "imagepath": "34922.png"
+  },
+  {
+    "name": "Chicken wing",
+    "id": 34982,
+    "image": "Chicken wing.png",
+    "imagepath": "34982.png"
   },
   {
     "name": "Chicken wing in vinegar",
@@ -21594,6 +21648,12 @@
     "imagepath": "34924.png"
   },
   {
+    "name": "Colonel radick's bone",
+    "id": 34984,
+    "image": "Colonel radick's bone.png",
+    "imagepath": "34984.png"
+  },
+  {
     "name": "Colonel radick's bone in vinegar",
     "id": 34864,
     "image": "Colonel radick's bone in vinegar.png",
@@ -22972,6 +23032,12 @@
     "id": 34926,
     "image": "Cow bone (polished).png",
     "imagepath": "34926.png"
+  },
+  {
+    "name": "Cow bone",
+    "id": 34986,
+    "image": "Cow bone.png",
+    "imagepath": "34986.png"
   },
   {
     "name": "Cow bone in vinegar",
@@ -25458,6 +25524,12 @@
     "imagepath": "34928.png"
   },
   {
+    "name": "Crawling hand bone",
+    "id": 34988,
+    "image": "Crawling hand bone.png",
+    "imagepath": "34988.png"
+  },
+  {
     "name": "Crawling hand bone in vinegar",
     "id": 34868,
     "image": "Crawling hand bone in vinegar.png",
@@ -25588,6 +25660,12 @@
     "id": 34930,
     "image": "Crocodile bone (polished).png",
     "imagepath": "34930.png"
+  },
+  {
+    "name": "Crocodile bone",
+    "id": 34990,
+    "image": "Crocodile bone.png",
+    "imagepath": "34990.png"
   },
   {
     "name": "Crocodile bone in vinegar",
@@ -26884,6 +26962,12 @@
     "id": 34932,
     "image": "Cyclops bone (polished).png",
     "imagepath": "34932.png"
+  },
+  {
+    "name": "Cyclops bone",
+    "id": 34992,
+    "image": "Cyclops bone.png",
+    "imagepath": "34992.png"
   },
   {
     "name": "Cyclops bone in vinegar",
@@ -30856,6 +30940,12 @@
     "id": 34934,
     "image": "Druid ribs (polished).png",
     "imagepath": "34934.png"
+  },
+  {
+    "name": "Druid ribs",
+    "id": 34994,
+    "image": "Druid ribs.png",
+    "imagepath": "34994.png"
   },
   {
     "name": "Druid ribs in vinegar",
@@ -35370,6 +35460,12 @@
     "imagepath": "34936.png"
   },
   {
+    "name": "Fox bone",
+    "id": 34996,
+    "image": "Fox bone.png",
+    "imagepath": "34996.png"
+  },
+  {
     "name": "Fox bone in vinegar",
     "id": 34876,
     "image": "Fox bone in vinegar.png",
@@ -35550,6 +35646,12 @@
     "imagepath": "3799.png"
   },
   {
+    "name": "Fremennik graceful ornament kit",
+    "id": 35027,
+    "image": "Fremennik graceful ornament kit.png",
+    "imagepath": "35027.png"
+  },
+  {
     "name": "Fremennik green cloak",
     "id": 3765,
     "image": "Fremennik green cloak.png",
@@ -35620,6 +35722,12 @@
     "id": 3793,
     "image": "Fremennik robe.png",
     "imagepath": "3793.png"
+  },
+  {
+    "name": "Fremennik sail fabric",
+    "id": 35029,
+    "image": "Fremennik sail fabric.png",
+    "imagepath": "35029.png"
   },
   {
     "name": "Fremennik salvage",
@@ -35788,6 +35896,12 @@
     "id": 34938,
     "image": "Frogeel spine (polished).png",
     "imagepath": "34938.png"
+  },
+  {
+    "name": "Frogeel spine",
+    "id": 34998,
+    "image": "Frogeel spine.png",
+    "imagepath": "34998.png"
   },
   {
     "name": "Frogeel spine in vinegar",
@@ -36394,6 +36508,12 @@
     "id": 27167,
     "image": "Ghostly robe (top) (Last Man Standing).png",
     "imagepath": "27167.png"
+  },
+  {
+    "name": "Ghostly sail fabric",
+    "id": 35031,
+    "image": "Ghostly sail fabric.png",
+    "imagepath": "35031.png"
   },
   {
     "name": "Ghostspeak amulet",
@@ -37026,6 +37146,12 @@
     "imagepath": "34940.png"
   },
   {
+    "name": "Gnome child bone",
+    "id": 35000,
+    "image": "Gnome child bone.png",
+    "imagepath": "35000.png"
+  },
+  {
     "name": "Gnome child bone in vinegar",
     "id": 34880,
     "image": "Gnome child bone in vinegar.png",
@@ -37156,6 +37282,12 @@
     "id": 34942,
     "image": "Goat ribs (polished).png",
     "imagepath": "34942.png"
+  },
+  {
+    "name": "Goat ribs",
+    "id": 35002,
+    "image": "Goat ribs.png",
+    "imagepath": "35002.png"
   },
   {
     "name": "Goat ribs in vinegar",
@@ -38076,6 +38208,18 @@
     "imagepath": "30050.png"
   },
   {
+    "name": "Graceful cape",
+    "id": 35042,
+    "image": "Graceful cape (Fremennik).png",
+    "imagepath": "35042.png"
+  },
+  {
+    "name": "Graceful cape",
+    "id": 35044,
+    "image": "Graceful cape (Fremennik).png",
+    "imagepath": "35044.png"
+  },
+  {
     "name": "Graceful gloves",
     "id": 11858,
     "image": "Graceful gloves.png",
@@ -38362,6 +38506,18 @@
     "id": 30047,
     "image": "Graceful hood (Varlamore).png",
     "imagepath": "30047.png"
+  },
+  {
+    "name": "Graceful hood",
+    "id": 35039,
+    "image": "Graceful hood (Fremennik).png",
+    "imagepath": "35039.png"
+  },
+  {
+    "name": "Graceful hood",
+    "id": 35041,
+    "image": "Graceful hood (Fremennik).png",
+    "imagepath": "35041.png"
   },
   {
     "name": "Graceful legs",
@@ -40500,6 +40656,12 @@
     "imagepath": "32106.png"
   },
   {
+    "name": "Guthixian root",
+    "id": 35026,
+    "image": "Guthixian root.png",
+    "imagepath": "35026.png"
+  },
+  {
     "name": "Guthixian temple teleport",
     "id": 29684,
     "image": "Guthixian temple teleport.png",
@@ -41788,6 +41950,18 @@
     "id": 2631,
     "image": "Highwayman mask.png",
     "imagepath": "2631.png"
+  },
+  {
+    "name": "Hill giant bone",
+    "id": 35004,
+    "image": "Hill giant bone.png",
+    "imagepath": "35004.png"
+  },
+  {
+    "name": "Hill giant bone",
+    "id": 34944,
+    "image": "Hill giant bone (polished).png",
+    "imagepath": "34944.png"
   },
   {
     "name": "Hill giant bone in vinegar",
@@ -43516,6 +43690,18 @@
     "id": 30343,
     "image": "Infernal harpoon (or) (Trailblazer Reloaded).png",
     "imagepath": "30343.png"
+  },
+  {
+    "name": "Infernal mage bone",
+    "id": 35006,
+    "image": "Infernal mage bone.png",
+    "imagepath": "35006.png"
+  },
+  {
+    "name": "Infernal mage bone",
+    "id": 34946,
+    "image": "Infernal mage bone (polished).png",
+    "imagepath": "34946.png"
   },
   {
     "name": "Infernal mage bone in vinegar",
@@ -47886,6 +48072,18 @@
     "imagepath": "25826.png"
   },
   {
+    "name": "Lizardman bone",
+    "id": 35008,
+    "image": "Lizardman bone.png",
+    "imagepath": "35008.png"
+  },
+  {
+    "name": "Lizardman bone",
+    "id": 34948,
+    "image": "Lizardman bone (polished).png",
+    "imagepath": "34948.png"
+  },
+  {
     "name": "Lizardman bone in vinegar",
     "id": 34888,
     "image": "Lizardman bone in vinegar.png",
@@ -48436,6 +48634,18 @@
     "id": 30009,
     "image": "Lye paste.png",
     "imagepath": "30009.png"
+  },
+  {
+    "name": "Lynx bone",
+    "id": 35010,
+    "image": "Lynx bone.png",
+    "imagepath": "35010.png"
+  },
+  {
+    "name": "Lynx bone",
+    "id": 34950,
+    "image": "Lynx bone (polished).png",
+    "imagepath": "34950.png"
   },
   {
     "name": "Lynx bone in vinegar",
@@ -50920,6 +51130,18 @@
     "id": 30910,
     "image": "Minor medium scroll case.png",
     "imagepath": "30910.png"
+  },
+  {
+    "name": "Minotaur bone",
+    "id": 35012,
+    "image": "Minotaur bone.png",
+    "imagepath": "35012.png"
+  },
+  {
+    "name": "Minotaur bone",
+    "id": 34952,
+    "image": "Minotaur bone (polished).png",
+    "imagepath": "34952.png"
   },
   {
     "name": "Minotaur bone in vinegar",
@@ -55648,6 +55870,18 @@
     "id": 34646,
     "image": "Orion.png",
     "imagepath": "34646.png"
+  },
+  {
+    "name": "Ork skull",
+    "id": 35014,
+    "image": "Ork skull.png",
+    "imagepath": "35014.png"
+  },
+  {
+    "name": "Ork skull",
+    "id": 34954,
+    "image": "Ork skull (polished).png",
+    "imagepath": "34954.png"
   },
   {
     "name": "Ork skull in vinegar",
@@ -70710,6 +70944,18 @@
     "imagepath": "6636.png"
   },
   {
+    "name": "Sorebones bone",
+    "id": 35016,
+    "image": "Sorebones bone.png",
+    "imagepath": "35016.png"
+  },
+  {
+    "name": "Sorebones bone",
+    "id": 34956,
+    "image": "Sorebones bone (polished).png",
+    "imagepath": "34956.png"
+  },
+  {
     "name": "Sorebones bone in vinegar",
     "id": 34896,
     "image": "Sorebones bone in vinegar.png",
@@ -73672,6 +73918,12 @@
     "id": 28924,
     "image": "Sunfire splinters 4.png",
     "imagepath": "28924.png"
+  },
+  {
+    "name": "Sunken treasure",
+    "id": 35033,
+    "image": "Sunken treasure 5.png",
+    "imagepath": "35033.png"
   },
   {
     "name": "Sunlight antelope antler",
@@ -77028,6 +77280,18 @@
     "imagepath": "5304.png"
   },
   {
+    "name": "Tortoise bone",
+    "id": 35018,
+    "image": "Tortoise bone.png",
+    "imagepath": "35018.png"
+  },
+  {
+    "name": "Tortoise bone",
+    "id": 34958,
+    "image": "Tortoise bone (polished).png",
+    "imagepath": "34958.png"
+  },
+  {
     "name": "Tortoise bone in vinegar",
     "id": 34898,
     "image": "Tortoise bone in vinegar.png",
@@ -78150,6 +78414,18 @@
     "imagepath": "7060.png"
   },
   {
+    "name": "Turoth leg",
+    "id": 35020,
+    "image": "Turoth leg.png",
+    "imagepath": "35020.png"
+  },
+  {
+    "name": "Turoth leg",
+    "id": 34960,
+    "image": "Turoth leg (polished).png",
+    "imagepath": "34960.png"
+  },
+  {
     "name": "Turoth leg in vinegar",
     "id": 34900,
     "image": "Turoth leg in vinegar.png",
@@ -78742,6 +79018,18 @@
     "id": 1861,
     "image": "Ugthanki meat.png",
     "imagepath": "1861.png"
+  },
+  {
+    "name": "Ugthanki ribs",
+    "id": 35022,
+    "image": "Ugthanki ribs.png",
+    "imagepath": "35022.png"
+  },
+  {
+    "name": "Ugthanki ribs",
+    "id": 34962,
+    "image": "Ugthanki ribs (polished).png",
+    "imagepath": "34962.png"
   },
   {
     "name": "Ugthanki ribs in vinegar",
@@ -81136,6 +81424,18 @@
     "id": 9087,
     "image": "Waking sleep vial.png",
     "imagepath": "9087.png"
+  },
+  {
+    "name": "Wallasalki bone",
+    "id": 35024,
+    "image": "Wallasalki bone.png",
+    "imagepath": "35024.png"
+  },
+  {
+    "name": "Wallasalki bone",
+    "id": 34964,
+    "image": "Wallasalki bone (polished).png",
+    "imagepath": "34964.png"
   },
   {
     "name": "Wallasalki bone in vinegar",
