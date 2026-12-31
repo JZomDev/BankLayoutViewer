@@ -10416,6 +10416,12 @@
     "imagepath": "25208.png"
   },
   {
+    "name": "Blue christmas present",
+    "id": 35079,
+    "image": "Blue christmas present.png",
+    "imagepath": "35079.png"
+  },
+  {
     "name": "Blue circle",
     "id": 9613,
     "image": "Blue circle.png",
@@ -31910,7 +31916,7 @@
   {
     "name": "Egg",
     "id": 30970,
-    "image": "Egg (Humphrey Dumphrey).png",
+    "image": "Egg (Humphrey Dumphrey, Christmas).png",
     "imagepath": "30970.png"
   },
   {
@@ -34402,6 +34408,12 @@
     "id": 10092,
     "image": "Ferret.png",
     "imagepath": "10092.png"
+  },
+  {
+    "name": "Festive chocchip crunchies",
+    "id": 35082,
+    "image": "Festive chocchip crunchies.png",
+    "imagepath": "35082.png"
   },
   {
     "name": "Festive elf hat",
@@ -47682,6 +47694,12 @@
     "imagepath": "34760.png"
   },
   {
+    "name": "Letter from santa",
+    "id": 35080,
+    "image": "Letter from santa.png",
+    "imagepath": "35080.png"
+  },
+  {
     "name": "Letter to surok",
     "id": 11009,
     "image": "Letter to surok.png",
@@ -47696,7 +47714,7 @@
   {
     "name": "Letvek in a bucket",
     "id": 33833,
-    "image": "Letvek in a bucket.png",
+    "image": "Letvek in a bucket (Christmas).png",
     "imagepath": "33833.png"
   },
   {
@@ -48910,6 +48928,12 @@
     "id": 29550,
     "image": "Magic dolmen.png",
     "imagepath": "29550.png"
+  },
+  {
+    "name": "Magic dust",
+    "id": 35081,
+    "image": "Magic dust.png",
+    "imagepath": "35081.png"
   },
   {
     "name": "Magic egg ball",
@@ -59364,6 +59388,18 @@
     "imagepath": "32815.png"
   },
   {
+    "name": "Pyjama bottoms",
+    "id": 35094,
+    "image": "Pyjama bottoms.png",
+    "imagepath": "35094.png"
+  },
+  {
+    "name": "Pyjama top",
+    "id": 35092,
+    "image": "Pyjama top.png",
+    "imagepath": "35092.png"
+  },
+  {
     "name": "Pyramid top",
     "id": 6970,
     "image": "Pyramid top.png",
@@ -61048,6 +61084,12 @@
     "id": 29235,
     "image": "Red chinchompa tuft.png",
     "imagepath": "29235.png"
+  },
+  {
+    "name": "Red christmas present",
+    "id": 35077,
+    "image": "Red christmas present.png",
+    "imagepath": "35077.png"
   },
   {
     "name": "Red circle",
@@ -83346,6 +83388,30 @@
     "imagepath": "2341.png"
   },
   {
+    "name": "Wrapping paper",
+    "id": 35090,
+    "image": "Wrapping paper (used).png",
+    "imagepath": "35090.png"
+  },
+  {
+    "name": "Wrapping paper",
+    "id": 35088,
+    "image": "Wrapping paper (green and red).png",
+    "imagepath": "35088.png"
+  },
+  {
+    "name": "Wrapping paper",
+    "id": 35086,
+    "image": "Wrapping paper (green).png",
+    "imagepath": "35086.png"
+  },
+  {
+    "name": "Wrapping paper",
+    "id": 35084,
+    "image": "Wrapping paper (red).png",
+    "imagepath": "35084.png"
+  },
+  {
     "name": "Wrath nerve",
     "id": 28457,
     "image": "Wrath nerve.png",
@@ -83956,6 +84022,12 @@
     "id": 1023,
     "image": "Yellow cape.png",
     "imagepath": "1023.png"
+  },
+  {
+    "name": "Yellow christmas present",
+    "id": 35078,
+    "image": "Yellow christmas present.png",
+    "imagepath": "35078.png"
   },
   {
     "name": "Yellow crystal",
